@@ -8,10 +8,10 @@ Most of my recent work has been around model integrations, agent execution, and 
 
 ## Open Source Projects
 
-- **Argus** lets coding agents test web applications in a real browser through MCP. It independently verifies suspected bugs and can turn supported checks into Playwright regression tests. [Demo](https://yichenwu.dev/projects/argus) · [Source](https://github.com/chriswu727/argus)
-- **AgentDetox** helps protect agent memory by blocking known-risk writes, flagging suspicious changes, and letting you undo individual edits. [Demo](https://yichenwu.dev/projects/agentdetox) · [Source](https://github.com/chriswu727/agentdetox)
-- **memBrain** gives Claude Code and Codex a shared local memory. You can trace each saved note back to the conversation it came from. *In development.* [Source](https://github.com/chriswu727/memBrain)
-- **Myth Atlas** is an interactive atlas exploring the similarities between mythologies across cultures, with a world map and a comparative Wheel of Ages. [Live site](https://myth-atlas.vercel.app/en) · [Source](https://github.com/chriswu727/myth-atlas)
+- **Argus** helps coding agents test web apps like a QA engineer. They follow real user workflows and try edge cases, while Argus independently verifies suspected bugs before they’re reported. [Demo](https://yichenwu.dev/projects/argus) · [Source](https://github.com/chriswu727/argus)
+- **AgentDetox** helps protect coding agents from persistent prompt injection and memory poisoning. It flags suspicious changes to agent memory, instructions, and skills so developers can review and undo them. [Demo](https://yichenwu.dev/projects/agentdetox) · [Source](https://github.com/chriswu727/agentdetox)
+- **memBrain** is an experimental long-term memory engine for AI agents, inspired by how humans form memories, recall past experiences, and update their understanding over time. *In development.* [Source](https://github.com/chriswu727/memBrain)
+- **Myth Atlas** is an interactive exploration of striking parallels between myths from different cultures, from great floods to the destruction and rebirth of the world. [Live site](https://myth-atlas.vercel.app/en) · [Source](https://github.com/chriswu727/myth-atlas)
 
 ## Professional Experience
 
@@ -19,8 +19,8 @@ Most of my recent work has been around model integrations, agent execution, and 
 
 I work on a generative filmmaking platform used by thousands of people, with support for more than 10 model providers.
 
-- **AI Platform:** I integrate models through shared APIs and work on the services that handle generation requests, track their progress, and recover from failures.
-- **SuperAgent:** I built the first web prototype and helped bring it to desktop. I work on how the agent plans and edits films, remembers user preferences, and estimates the cost of its work.
+- **AI Platform:** I integrated language, image, video, and audio models through shared APIs and improved how our gateway handles provider errors. I also made it safe to retry generation requests after a disconnect without starting the same job twice.
+- **SuperAgent:** I owned the agent side of SuperAgent from the first web prototype through the desktop release. I built the logic for planning shots, using tools, editing footage with Python scripts, and remembering user preferences.
 - **Director:** I built the agent loop and 40+ typed tools for a collaborative editing canvas, with PostgreSQL for conversation state and Redis Streams for real-time updates.
 - **Video Analytics:** I built 20+ processing nodes and optimized tracking performance for a deployment handling 48 live camera streams.
 
